@@ -1,0 +1,13 @@
+{
+  "name": "scanner-widget",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node tools/package-widget.cjs"
+  },
+  "devDependencies": {
+    "@babel/core": "7.5.5",
+    "babel-plugin-remove-import-export": "1.1.0",
+    "yazl": "2.5.1"
+  }
+}

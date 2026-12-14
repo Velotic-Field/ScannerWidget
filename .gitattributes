@@ -1,0 +1,3 @@
+# Preserve the recovered files as written in the original widget project.
+src/** -text whitespace=-blank-at-eol,-blank-at-eof,-space-before-tab
+metadata.xml -text whitespace=-blank-at-eol,-blank-at-eof
